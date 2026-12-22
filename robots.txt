@@ -37,3 +37,5 @@ Disallow: /
 User-agent: *
 Allow: /
 Sitemap: https://afritech-advisory.github.io/Afritech-Advisory-afritech-tournament-desk/sitemap.xml
+Sitemap: https://afritech-advisory.github.io/afritech-sports-cv-desk/sitemap.xml
+Sitemap: https://afritech-advisory.github.io/afritech-matchiq/sitemap.xml
